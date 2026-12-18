@@ -18,7 +18,7 @@ class TestCalculator(unittest.TestCase):
         self.assertEqual(add(60, 20), 80)
 
     def test_subtract(self):
-        self.assertEqual(subtract(30, 10), 40)
+        self.assertEqual(subtract(30, 30), 00)
 
     def test_multiply(self):
         self.assertEqual(multiply(5, 4), 20)
@@ -29,7 +29,7 @@ if __name__ == "__main__":
 
     print("Student Calculator Application")
     print("Addition:", add(60, 20))
-    print("Subtraction:", subtract(30, 10))
+    print("Subtraction:", subtract(30, 30))
     print("Multiplication:", multiply(5, 4))
 
     print("\nExecuting Automated Tests...\n")
